@@ -1,0 +1,594 @@
+BveTs Map 2.02:utf-8
+
+# 黄浦路/中山路沿线 第一版低模景物
+# 参考视频: BV1UBEMzPESz (兴工街→小平岛前，反向) 及 KMZ/OSM
+# 电杆/树/建筑：Nagoya_Common 既有素材；围栏：DLT202 自建低模
+# 5502-6343m 为 202 上跨黄浦路桥：低模桥面/声屏障/桥墩；桥下黄浦路见 HuangpuRd_othertrack.txt
+# 电杆、树、围栏、桥体用 Repeater；建筑用 Structure.Put
+
+0;
+Repeater['ScPoleR1'].Begin('up', 3.4, 0, 0, 0, 0, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScPoleL1'].Begin('up', -7.4, 0, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
+
+300;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+390;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+450;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+480;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+525;
+Repeater['ScFenceR1'].Begin('up', 2.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+Repeater['ScFenceL1'].Begin('up', -6.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+Repeater['ScTreeA'].Begin('up', 22, -0.2, 0, 0, 90, 0, 0, 11.0, 20, '202Tree0', '202Tree1', '202Tree2');
+
+570;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+600;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+660;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+750;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+840;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+900;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+930;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+1020;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+1050;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1110;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+1200;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1290;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+1350;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1380;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+1470;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+1500;
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1560;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+1650;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1740;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+1800;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+1830;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+1920;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+1950;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2010;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+2100;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2190;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+2250;
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2280;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+2370;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+2400;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2460;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+2550;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2640;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+2700;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2730;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+2820;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+2850;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+2910;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+3000;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3090;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+3150;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3180;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+3270;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+3300;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3360;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+3450;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3540;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+3600;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3630;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+3720;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+3750;
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3810;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+3900;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+3990;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+4000;
+Repeater['ScPoleL1'].End();
+
+4050;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4080;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+4120;
+Repeater['ScFenceR1'].End();
+Repeater['ScFenceL1'].End();
+
+4170;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+4200;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4250;
+Repeater['ScFenceR2'].Begin('up', 2.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+Repeater['ScFenceL2'].Begin('up', -6.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+
+4260;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+4350;
+Repeater['ScPoleL2'].Begin('up', -7.4, 0, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4440;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+4500;
+Structure['202Mansion1'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4530;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+4620;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+4650;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4710;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+4800;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4890;
+Structure['202Mansion4'].Put('up', 38, 0, 0, 0, 0, 0, 0, 20);
+
+4950;
+Structure['202Mansion4'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+4980;
+Structure['202Mansion0'].Put('up', 40, 0, 0, 0, 0, 0, 0, 20);
+
+5000;
+Repeater['ScTreeA'].End();
+
+5070;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+
+5100;
+Structure['202Mansion0'].Put('up', -85, 0, 0, 0, 180, 0, 0, 20);
+
+5200;
+Repeater['ScFenceR2'].End();
+Repeater['ScFenceL2'].End();
+
+5225;
+Repeater['ScFenceR3'].Begin('up', 2.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+Repeater['ScFenceL3'].Begin('up', -6.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+
+5350;
+Repeater['ScPoleR1'].End();
+Repeater['ScPoleL2'].End();
+
+5500;
+Repeater['ScFenceR3'].End();
+Repeater['ScFenceL3'].End();
+
+5502;
+Repeater['ScPoleR2'].Begin('up', 3.4, 0, 0, 0, 0, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScPoleL3'].Begin('up', -7.4, 0, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScBridgeDeck'].Begin('up', 0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeDeck');
+Repeater['ScBridgeNoise'].Begin('up', 0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeNoise');
+
+5620;
+Repeater['ScBridgePier'].Begin('up', -2.8, -0.6, 0, 0, 0, 0, 0, 2.0, 30.0, '202BridgePier');
+
+6343;
+Repeater['ScPoleR2'].End();
+Repeater['ScPoleL3'].End();
+Repeater['ScBridgeDeck'].End();
+Repeater['ScBridgeNoise'].End();
+Repeater['ScBridgePier'].End();
+
+6345;
+Repeater['ScPoleR3'].Begin('up', 3.4, 0, 0, 0, 0, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScPoleL4'].Begin('up', -7.4, 0, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScFenceR4'].Begin('up', 2.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+Repeater['ScFenceL4'].Begin('up', -6.0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202Fence');
+
+6350;
+Repeater['ScTreeB'].Begin('up', -24, -0.2, 0, 0, 90, 0, 0, 11.0, 20, '202Tree0', '202Tree1', '202Tree2');
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+6440;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+6500;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+6530;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+6620;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+6650;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+6710;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+6800;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion1'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+6890;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+6950;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+6980;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+7070;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+7100;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7160;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+7250;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7340;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+7400;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7430;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+7520;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+7550;
+Structure['202Mansion1'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7610;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+7700;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7790;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+7850;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+7880;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+7970;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+8000;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8060;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+8150;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8240;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+8300;
+Structure['202Mansion1'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8330;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+8420;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+8450;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8510;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+8600;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8690;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+8750;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8780;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+8870;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+8900;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+8960;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+9050;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion1'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9140;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+9200;
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9230;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+9320;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+9350;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9410;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+9500;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9590;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+9650;
+Structure['202Mansion0'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9680;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+
+9770;
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+9800;
+Structure['202Mansion1'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+9860;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+9950;
+Structure['202Mansion0'].Put('up', -40, 0, 0, 0, 180, 0, 0, 20);
+Structure['202Mansion4'].Put('up', 80, 0, 0, 0, 0, 0, 0, 20);
+
+10040;
+Structure['202Mansion4'].Put('up', -38, 0, 0, 0, 180, 0, 0, 20);
+
+10091;
+Repeater['ScTreeB'].End();
+Repeater['ScTreeC'].Begin('up', 20, -0.2, 0, 0, 90, 0, 0, 11.0, 30, '202Tree0', '202Tree1', '202Tree2');
+Repeater['ScTreeD'].Begin('up', -20, -0.2, 0, 0, 90, 0, 0, 11.0, 30, '202Tree0', '202Tree1', '202Tree2');
+
+10150;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+10260;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+10370;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+10480;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+10590;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+10700;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+10810;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+10920;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+11030;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+11140;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+11241;
+Repeater['ScFenceR4'].End();
+Repeater['ScFenceL4'].End();
+
+11250;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+11360;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+11470;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+11580;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+11690;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+11800;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+11910;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+12020;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+12130;
+Structure['202Mansion1'].Put('up', 60, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion1'].Put('up', -60, 0, 0, 0, 180, 0, 0, 20);
+
+12240;
+Structure['202Mansion4'].Put('up', 30, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion4'].Put('up', -30, 0, 0, 0, 180, 0, 0, 20);
+
+12350;
+Structure['202Mansion0'].Put('up', 32, 0, 0, 0, 0, 0, 0, 20);
+Structure['202Mansion0'].Put('up', -32, 0, 0, 0, 180, 0, 0, 20);
+
+12470;
+Repeater['ScTreeC'].End();
+
+12479;
+Repeater['ScPoleR3'].End();
+Repeater['ScPoleL4'].End();
+Repeater['ScTreeD'].End();
+

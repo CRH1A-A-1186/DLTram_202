@@ -4,11 +4,14 @@ Structure.Load('Structure\Structure.txt');
 
 
 include 'up.txt';
+include 'HuangpuRd_othertrack.txt';
+include 'scenery.txt';
 
 0;
 Repeater['up'].Begin0('up',3,1,1,'202Slab1');
 Repeater['down'].Begin0('down',3,1,1,'202Slab1');
 Track['down'].Position(-4,0);
+Repeater['road'].Begin0('HuangpuRd',3,3,3,'202Road');
 
 #停车位置
 127; Station['小平岛前'].Put(1,-2,2);
@@ -17,4 +20,6 @@ Track['down'].Position(-4,0);
 1705; Station['中国华录'].Put(1,-2,2);
 2652; Station['七贤岭地铁站'].Put(1,-2,-2);
 3101; Station['万达广场'].Put(1,-2,2);
+10091.92;
+Repeater['road'].End();
 12398; Station['兴工街'].Put(1,-2,2);
