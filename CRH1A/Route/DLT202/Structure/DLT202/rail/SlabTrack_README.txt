@@ -3,7 +3,8 @@ DLT202 轨道模型说明（2026-12-18 更新）
 
 坐标：BVE .x 坐标，x 向右、y 向上、z 沿线路前进；单线；轨距 1435mm
       （两股钢轨轨头内侧垂直面位于 x=±0.7175m，轨头中心线 x=±0.754m）。
-      轨顶高度除 StreetTrack 外均为 y=+0.150m，与既有 202Slab1/2 对齐。
+      轨顶高度全部为 y=+0.150m，与既有 202Slab1/2 对齐（StreetTrack 已于
+      2026-12-18 统一到这个轨顶基准）。
       长度单位 m；z 从 0 开始。
 
 一、高架桥无砟轨道（依据 photos/Rail_Type_Slab_1.jpg、Rail_Type_Slab_2.jpg）
@@ -97,10 +98,12 @@ DLT202 轨道模型说明（2026-12-18 更新）
    - 1128三角面 / 3384顶点 / 10材质（全部贴图）。
    - 结构键：202BallastTrack、202GreenTrack（已按POV铺入 main.txt）。
 6) StreetTrack_2m.x  路面嵌入式轨道（POV 兴工街起点；附加类型）
-   - 宽2.80m；沥青面 y=0，轨顶 y=+0.020m，底面 y=-0.160m；124三角面。
-   - 轨顶基准与上面模型不同：本模型按路面嵌入式做轨顶 +0.020m（与路面齐平），
-     铺设为 y=0，不整体抬高；与 Green/Ballast（轨顶 +0.150m）衔接处存在
-     13cm 轨顶高差（见第三节）。
+   - 宽2.80m；沥青面 y=0，轨顶 y=+0.150m，轨脚/轨底 y=0，底面 y=-0.160m；
+     124三角面 / 372顶点。
+   - 2026-12-18 高度统一：钢轨不再下沉 0.13m（旧 y_offset=-0.13、轨顶+0.020），
+     改为 y_offset=0，轨顶 +0.150m，与 Green/Ballast/Type2/旧202Slab1 完全一致；
+     沥青面仍保持 y=0（与 Green/Type1/Type2 板顶同高），轨脚落在沥青面上。
+     此改动消除了 10239/10240m 等 Street↔Green 接缝处的 13cm 轨顶高差。
 
 三、按 POV 铺入 Street / Green / Ballast 轨道（2026-12-18）
 ----------------------------------------------------------------
@@ -154,11 +157,13 @@ B=BallastTrack，T2=Type2桥段，O=旧202Slab1 1m过渡）：
   S 覆盖约52%（街道路面段）、G 约30%、B 约11%、桥段约7%。
 
 高度基准提示：
-  - StreetTrack 轨顶 y=+0.020、沥青面 y=0，按 y=0 铺在路面上，钢轨与路面齐平；
-  - GreenTrack / BallastTrack / 桥段轨顶 y=+0.150，与旧 202Slab1 一致；
-  - 二者衔接处（如 1400 / 1560 / 6960 / 7400m 等）有 0.13m 轨顶高差，这是两个
-    模型原有的基准差；QMV 中车体沿 BVE 轨道走，不影响走行。若要完全等高，
-    需要另做 Street 13cm 抬高版或做过渡件（本次未做，保留 POV 的路面齐平效果）。
+  - 2026-12-18 修正后，所有主线段模型（StreetTrack / GreenTrack / BallastTrack /
+    Type2 / 旧202Slab1）轨顶均为 y=+0.150m，Street↔Green 接缝处轨顶与板顶
+    （y=0）均齐平，不再有 13cm 高差；
+  - StreetTrack 沥青面 y=0、轨脚 y=0、轨顶 +0.150；GreenTrack 板顶 y=0、轨顶
+    +0.150；BallastTrack 道砟顶 y=+0.045（比街/板面高4.5cm，为道砟肩的自然高差），
+    轨顶 +0.150；
+  - QMV 已在 10239m 原接缝处复核：Street 侧钢轨与 Green 侧钢轨、板面齐平。
   - 202Road 仍按原 HuangpuRd 轨 0–10091.92m 铺设，结束点保留在 10091.92m；
     2m 分段在 10092m 处做了无缝接续。
 
@@ -189,7 +194,7 @@ B=BallastTrack，T2=Type2桥段，O=旧202Slab1 1m过渡）：
 五、验证
 --------
 - 独立解析全部 .x 文件：6个模型轨距均为 1.435m；z 长度 2.000 / 2.000 / 1.000 /
-  2.000 / 2.000 / 2.000m；轨顶 y：桥段三件 0.150m、Ballast/Green 0.150m、Street 0.020m；
+  2.000 / 2.000 / 2.000m；轨顶 y：桥段三件、Ballast、Green、Street 均为 0.150m；
   无零面积三角形，法线全部单位长，全部材质均引用存在的贴图。
 - 三角形数：Type1-2m 988；Type2-2m 1000；Type2-1m 496；Street 124；
   Ballast 674；Green 1128。
@@ -216,17 +221,19 @@ B=BallastTrack，T2=Type2桥段，O=旧202Slab1 1m过渡）：
     声屏障基座、电杆和 Type2 轨道均正常；轨道板与桥面板不再共面穿模。
 - QuickMapViewer v0.4.0 按 POV 铺设其它类型后复核（2026-12-18）：
   * Loc 5374m：202BallastTrack 道砟/轨枕/扣件可见，位于 4258–5502m 道砟段。
-  * Loc 6552m：202StreetTrack 路面嵌入式轨道可见，沥青面、齐平钢轨，位于
+  * Loc 6552m：202StreetTrack 路面嵌入式轨道可见，沥青面、钢轨，位于
     6344–6960m 黑石礁街段；未见与路面 z-fighting。
   * Loc 6996m：202GreenTrack 绿化带板式轨道可见（草肩、草丛、板式扣件），
     位于 6960–7400m 绿化段。
-  * Loc 6942m：Street→Green 接缝处无空洞/重叠；可见两模型基准导致的轨顶高差
-    （Street +0.020m vs Green +0.150m），属于第三节说明的已知情况。
+  * Loc 6942m：Street→Green 接缝处无空洞/重叠；高度统一后轨顶平顺。
   * Loc 11369m：兴工街端 StreetTrack 街段正常（解放广场—锦辉商城—兴工街），
-    沥青面与齐平钢轨可见。
+    沥青面与钢轨可见。
+  * Loc 10239m（用户截图处，TY=0.6 近景）：修正后 Street 侧轨顶由 +0.020m
+    调到 +0.150m，与 Green 侧钢轨、板面齐平，原13cm高差消失；截图
+    qmv_seam_fixed_10239.png。
   * 以上截图在仓库外：qmv_ballast_5374.png、qmv_street_6552.png、
-    qmv_green_6996.png、qmv_street_11369.png、qmv_boxgirder_pier_5602.png、
-    qmv_boxgirder_deck.png。
+    qmv_green_6996.png、qmv_street_11369.png、qmv_seam_fixed_10239.png、
+    qmv_boxgirder_pier_5602.png、qmv_boxgirder_deck.png。
 - 未在 BVE 运行时内实际加载验证（按用户说明改用 QuickMapViewer 快速查看）。
 - 注：BVE .x 为了 UV/材质分界按面拆分顶点，不能直接通过闭合流形类 audit_mesh；
   本目录以 .x 结构解析、包围盒/轨距/贴图/法线/退化面检查及渲染检查为准。
