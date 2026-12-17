@@ -8,10 +8,31 @@ include 'HuangpuRd_othertrack.txt';
 include 'scenery.txt';
 
 0;
-Repeater['up'].Begin0('up',3,1,1,'202Slab1');
-Repeater['down'].Begin0('down',3,1,1,'202Slab1');
+Repeater['upPreBridge'].Begin0('up',3,1,1,'202Slab1');
+Repeater['downPreBridge'].Begin0('down',3,1,1,'202Slab1');
 Track['down'].Position(-4,0);
 Repeater['road'].Begin0('HuangpuRd',3,3,3,'202Road');
+
+#高架桥段 5502-6343m：换成 2m 纵梁板式无砟轨道（Type2）
+#841m = 420×2m + 1m 端部段；1m 端部段采用同一套纹理并延续 V 坐标
+5501.99;
+Repeater['upPreBridge'].End();
+Repeater['downPreBridge'].End();
+5502;
+Repeater['upBridgeSlab'].Begin0('up',3,2,2,'202SlabTrack2');
+Repeater['downBridgeSlab'].Begin0('down',3,2,2,'202SlabTrack2');
+6341.99;
+Repeater['upBridgeSlab'].End();
+Repeater['downBridgeSlab'].End();
+6342;
+Repeater['upBridgeEnd'].Begin0('up',3,1,1,'202SlabTrack2_1m');
+Repeater['downBridgeEnd'].Begin0('down',3,1,1,'202SlabTrack2_1m');
+6342.99;
+Repeater['upBridgeEnd'].End();
+Repeater['downBridgeEnd'].End();
+6343;
+Repeater['upAfterBridge'].Begin0('up',3,1,1,'202Slab1');
+Repeater['downAfterBridge'].Begin0('down',3,1,1,'202Slab1');
 
 #停车位置
 127; Station['小平岛前'].Put(1,-2,2);
