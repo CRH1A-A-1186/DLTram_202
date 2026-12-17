@@ -415,6 +415,8 @@ Curve.Interpolate(0.000000,0);
 
 #Pitch
 # 2026-12-15: 整线按 SRTM30m DEM 沿既有线形重算（150m 高斯平滑）；不再保留旧的 669-3478m 手工数据
+# 2026-12-17: 兴工街端（12100-12400m）按视频 POV 目测及 KMZ 实际乘车高程修正：
+#   取上坡 +10~12‰（POV 录制方向为约 10~12‰ 下坡），替代原 DEM 在此处的 +1~6‰ 及低谷。
 # 方向：小平岛前→兴工街（up 方向），正=上坡；视频为反向。
 # 注：5502-6343m 为 202 路上跨黄浦路桥位（OSM railway=tram, bridge=yes, layer=1）；
 #     此处只重算坡度，立体交叉由 scenery.txt 的桥梁结构和 HuangpuRd_othertrack.txt 的桥下 Y 偏移体现。
@@ -662,12 +664,12 @@ Gradient.Interpolate(-5.0);
 12000;
 Gradient.Interpolate(-13.7);
 12100;
-Gradient.Interpolate(-3.4);
+Gradient.Interpolate(10.0);
 12200;
-Gradient.Interpolate(6.0);
+Gradient.Interpolate(12.0);
 12300;
-Gradient.Interpolate(4.8);
+Gradient.Interpolate(12.0);
 12400;
-Gradient.Interpolate(1.0);
+Gradient.Interpolate(12.0);
 12450;
 Gradient.Interpolate(0.0);
