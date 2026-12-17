@@ -21,6 +21,10 @@ BallastExpansion,..\..\..\..\..\Nagoya_Common\Railway_Obj\Rail\Han_Line\BallastE
 BallastExpansionN,..\..\..\..\..\Nagoya_Common\Railway_Obj\Rail\Han_Line\BallastExpansionN.x
 202Slab1,DLT202\rail\Slab1.x
 202Slab2,DLT202\rail\Slab2.x
+# 2m 无砟轨道 / 路面嵌入式轨道（轨距1435mm，单线，z=0..2m）
+202SlabTrack1,DLT202\rail\SlabTrack_Type1_2m.x
+202SlabTrack2,DLT202\rail\SlabTrack_Type2_2m.x
+202StreetTrack,DLT202\rail\StreetTrack_2m.x
 202Road,DLT202\road\Road_Gray_3m.x
 
 #线路沿线景物（第一版）
