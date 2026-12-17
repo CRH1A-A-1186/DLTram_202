@@ -483,23 +483,25 @@ Track['HuangpuRd'].X.Interpolate(57.582,0.000);
 
 # Track['HuangpuRd'].Y
 # 2026-12-15: 202路跨黄浦路桥下穿；桥下路面比主线低 6m，两端各 150m 过渡。
+# 2026-12-18: 桥面改为 1.8m 高箱梁（梁底 y=-1.90m），桥下路面再降低至 -6.6m，
+#             桥下净空 4.70m >= CJJ 37 机动车道最小净高 4.5m；过渡段按比例调整。
 # 桥位：up 5502-6343m（OSM railway=tram bridge=yes），桥下黄浦路在约 5523-5585m 与主线交叉。
 0;
 Track['HuangpuRd'].Y.Interpolate(0.000, 0.000);
 5352;
 Track['HuangpuRd'].Y.Interpolate(0.000, 0.000);
 5400;
-Track['HuangpuRd'].Y.Interpolate(-1.450, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-1.600, 0.000);
 5450;
-Track['HuangpuRd'].Y.Interpolate(-4.340, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-4.780, 0.000);
 5502;
-Track['HuangpuRd'].Y.Interpolate(-6.000, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-6.600, 0.000);
 6343;
-Track['HuangpuRd'].Y.Interpolate(-6.000, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-6.600, 0.000);
 6400;
-Track['HuangpuRd'].Y.Interpolate(-4.060, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-4.470, 0.000);
 6450;
-Track['HuangpuRd'].Y.Interpolate(-1.200, 0.000);
+Track['HuangpuRd'].Y.Interpolate(-1.320, 0.000);
 6493;
 Track['HuangpuRd'].Y.Interpolate(0.000, 0.000);
 10091.920;

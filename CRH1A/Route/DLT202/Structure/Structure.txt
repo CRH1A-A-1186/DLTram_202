@@ -41,7 +41,7 @@ BallastExpansionN,..\..\..\..\..\Nagoya_Common\Railway_Obj\Rail\Han_Line\Ballast
 202Mansion4,..\..\..\..\..\Nagoya_Common\Build\mansion\04.x
 202Pole,..\..\..\..\..\Nagoya_Common\Railway_Obj\Pole\Pole0_0.x
 
-#202路跨黄浦路桥（5502-6343m，含低模桥面/声屏障/桥墩）
-202BridgeDeck,DLT202\bridge\BridgeDeck_5m.x
+#202路跨黄浦路桥（5502-6343m，30m跨单箱单室箱梁+盖梁双柱墩）
+202BridgeBox,DLT202\bridge\BoxGirder_5m.x
 202BridgeNoise,DLT202\bridge\BridgeNoiseWall_5m.x
-202BridgePier,DLT202\bridge\BridgePier.x
+202BridgePierBox,DLT202\bridge\BoxGirderPier.x

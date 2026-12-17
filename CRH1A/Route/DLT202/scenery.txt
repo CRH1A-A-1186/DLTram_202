@@ -3,7 +3,7 @@ BveTs Map 2.02:utf-8
 # 黄浦路/中山路沿线 第一版低模景物
 # 参考视频: BV1UBEMzPESz (兴工街→小平岛前，反向) 及 KMZ/OSM
 # 电杆/树/建筑：Nagoya_Common 既有素材；围栏：DLT202 自建低模
-# 5502-6343m 为 202 上跨黄浦路桥：低模桥面/声屏障/桥墩；桥下黄浦路见 HuangpuRd_othertrack.txt
+# 5502-6343m 为 202 上跨黄浦路桥：30m跨单箱单室箱梁+盖梁双柱墩；桥下黄浦路见 HuangpuRd_othertrack.txt
 # 电杆、树、围栏、桥体用 Repeater；建筑用 Structure.Put
 
 0;
@@ -286,13 +286,13 @@ Repeater['ScFenceR3'].End();
 Repeater['ScFenceL3'].End();
 
 5502;
-Repeater['ScPoleR2'].Begin('up', 3.4, 0, 0, 0, 0, 0, 0, 1.0, 32, '202Pole');
-Repeater['ScPoleL3'].Begin('up', -7.4, 0, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
-Repeater['ScBridgeDeck'].Begin('up', 0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeDeck');
-Repeater['ScBridgeNoise'].Begin('up', 0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeNoise');
+Repeater['ScPoleR2'].Begin('up', 3.4, -0.13, 0, 0, 0, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScPoleL3'].Begin('up', -7.4, -0.13, 0, 0, 180, 0, 0, 1.0, 32, '202Pole');
+Repeater['ScBridgeDeck'].Begin('up', 0, 0, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeBox');
+Repeater['ScBridgeNoise'].Begin('up', 0, -0.14, 0, 0, 0, 0, 1, 5.0, 5.0, '202BridgeNoise');
 
 5620;
-Repeater['ScBridgePier'].Begin('up', -2.8, -0.6, 0, 0, 0, 0, 0, 2.0, 30.0, '202BridgePier');
+Repeater['ScBridgePier'].Begin('up', -2.0, -1.90, 0, 0, 0, 0, 0, 2.0, 30.0, '202BridgePierBox');
 
 6343;
 Repeater['ScPoleR2'].End();
@@ -591,4 +591,3 @@ Repeater['ScTreeC'].End();
 Repeater['ScPoleR3'].End();
 Repeater['ScPoleL4'].End();
 Repeater['ScTreeD'].End();
-
