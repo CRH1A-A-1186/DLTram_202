@@ -7,33 +7,207 @@ include 'up.txt';
 include 'HuangpuRd_othertrack.txt';
 include 'scenery.txt';
 
+# 地面段 track type 按 POV 归类（OSM 站位里程 + POV 字幕时间对齐；短交叉口归并）
+# S=202StreetTrack(路面嵌入式) G=202GreenTrack(绿化带板式) B=202BallastTrack(道砟)
+# 2m Repeater 的起点/终点均为偶数里程；End() 取 boundary-0.01 防止末段折回。
+# 地面段 track type 按 POV 归类（OSM 站位里程 + POV 字幕时间对齐；短交叉口归并）
+# S=202StreetTrack(路面嵌入式) G=202GreenTrack(绿化带板式) B=202BallastTrack(道砟)
+# 2m Repeater 的起点/终点均为偶数里程；End() 取 boundary-0.01 防止末段折回。
 0;
-Repeater['upPreBridge'].Begin0('up',3,1,1,'202Slab1');
-Repeater['downPreBridge'].Begin0('down',3,1,1,'202Slab1');
-Track['down'].Position(-4,0);
 Repeater['road'].Begin0('HuangpuRd',3,3,3,'202Road');
-
-#高架桥段 5502-6343m：换成 2m 纵梁板式无砟轨道（Type2）
-#841m = 420×2m + 1m 端部段；1m 端部段采用同一套纹理并延续 V 坐标
+Track['down'].Position(-4,0);
+# —— 0-1400m : 202StreetTrack ——
+0;
+Repeater['up_0_1400'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_0_1400'].Begin0('down',3,2,2,'202StreetTrack');
+1399.99;
+Repeater['up_0_1400'].End();
+Repeater['down_0_1400'].End();
+# —— 1400-1560m : 202GreenTrack ——
+1400;
+Repeater['up_1400_1560'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_1400_1560'].Begin0('down',3,2,2,'202GreenTrack');
+1559.99;
+Repeater['up_1400_1560'].End();
+Repeater['down_1400_1560'].End();
+# —— 1560-1706m : 202StreetTrack ——
+1560;
+Repeater['up_1560_1706'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_1560_1706'].Begin0('down',3,2,2,'202StreetTrack');
+1705.99;
+Repeater['up_1560_1706'].End();
+Repeater['down_1560_1706'].End();
+# —— 1706-1990m : 202GreenTrack ——
+1706;
+Repeater['up_1706_1990'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_1706_1990'].Begin0('down',3,2,2,'202GreenTrack');
+1989.99;
+Repeater['up_1706_1990'].End();
+Repeater['down_1706_1990'].End();
+# —— 1990-2110m : 202StreetTrack ——
+1990;
+Repeater['up_1990_2110'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_1990_2110'].Begin0('down',3,2,2,'202StreetTrack');
+2109.99;
+Repeater['up_1990_2110'].End();
+Repeater['down_1990_2110'].End();
+# —— 2110-2480m : 202GreenTrack ——
+2110;
+Repeater['up_2110_2480'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_2110_2480'].Begin0('down',3,2,2,'202GreenTrack');
+2479.99;
+Repeater['up_2110_2480'].End();
+Repeater['down_2110_2480'].End();
+# —— 2480-3904m : 202StreetTrack ——
+2480;
+Repeater['up_2480_3904'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_2480_3904'].Begin0('down',3,2,2,'202StreetTrack');
+3903.99;
+Repeater['up_2480_3904'].End();
+Repeater['down_2480_3904'].End();
+# —— 3904-4258m : 202GreenTrack ——
+3904;
+Repeater['up_3904_4258'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_3904_4258'].Begin0('down',3,2,2,'202GreenTrack');
+4257.99;
+Repeater['up_3904_4258'].End();
+Repeater['down_3904_4258'].End();
+# —— 4258-5502m : 202BallastTrack ——
+4258;
+Repeater['up_4258_5502'].Begin0('up',3,2,2,'202BallastTrack');
+Repeater['down_4258_5502'].Begin0('down',3,2,2,'202BallastTrack');
 5501.99;
-Repeater['upPreBridge'].End();
-Repeater['downPreBridge'].End();
+Repeater['up_4258_5502'].End();
+Repeater['down_4258_5502'].End();
+# —— 高架桥段 5502-6342m：Type2 纵梁板式无砟轨道（2m×420） ——
 5502;
 Repeater['upBridgeSlab'].Begin0('up',3,2,2,'202SlabTrack2');
 Repeater['downBridgeSlab'].Begin0('down',3,2,2,'202SlabTrack2');
 6341.99;
 Repeater['upBridgeSlab'].End();
 Repeater['downBridgeSlab'].End();
+# —— 桥尾 1m 端部段 6342-6343m ——
 6342;
 Repeater['upBridgeEnd'].Begin0('up',3,1,1,'202SlabTrack2_1m');
 Repeater['downBridgeEnd'].Begin0('down',3,1,1,'202SlabTrack2_1m');
 6342.99;
 Repeater['upBridgeEnd'].End();
 Repeater['downBridgeEnd'].End();
+# —— 6343-6344m：旧 202Slab1 1m 过渡段（桥尾衔接） ——
 6343;
-Repeater['upAfterBridge'].Begin0('up',3,1,1,'202Slab1');
-Repeater['downAfterBridge'].Begin0('down',3,1,1,'202Slab1');
-
+Repeater['upOldFill'].Begin0('up',3,1,1,'202Slab1');
+Repeater['downOldFill'].Begin0('down',3,1,1,'202Slab1');
+6343.99;
+Repeater['upOldFill'].End();
+Repeater['downOldFill'].End();
+# —— 6344-6960m : 202StreetTrack ——
+6344;
+Repeater['up_6344_6960'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_6344_6960'].Begin0('down',3,2,2,'202StreetTrack');
+6959.99;
+Repeater['up_6344_6960'].End();
+Repeater['down_6344_6960'].End();
+# —— 6960-7400m : 202GreenTrack ——
+6960;
+Repeater['up_6960_7400'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_6960_7400'].Begin0('down',3,2,2,'202GreenTrack');
+7399.99;
+Repeater['up_6960_7400'].End();
+Repeater['down_6960_7400'].End();
+# —— 7400-7840m : 202StreetTrack ——
+7400;
+Repeater['up_7400_7840'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_7400_7840'].Begin0('down',3,2,2,'202StreetTrack');
+7839.99;
+Repeater['up_7400_7840'].End();
+Repeater['down_7400_7840'].End();
+# —— 7840-8200m : 202GreenTrack ——
+7840;
+Repeater['up_7840_8200'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_7840_8200'].Begin0('down',3,2,2,'202GreenTrack');
+8199.99;
+Repeater['up_7840_8200'].End();
+Repeater['down_7840_8200'].End();
+# —— 8200-8640m : 202StreetTrack ——
+8200;
+Repeater['up_8200_8640'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_8200_8640'].Begin0('down',3,2,2,'202StreetTrack');
+8639.99;
+Repeater['up_8200_8640'].End();
+Repeater['down_8200_8640'].End();
+# —— 8640-9120m : 202GreenTrack ——
+8640;
+Repeater['up_8640_9120'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_8640_9120'].Begin0('down',3,2,2,'202GreenTrack');
+9119.99;
+Repeater['up_8640_9120'].End();
+Repeater['down_8640_9120'].End();
+# —— 9120-9400m : 202StreetTrack ——
+9120;
+Repeater['up_9120_9400'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_9120_9400'].Begin0('down',3,2,2,'202StreetTrack');
+9399.99;
+Repeater['up_9120_9400'].End();
+Repeater['down_9120_9400'].End();
+# —— 9400-9500m : 202BallastTrack ——
+9400;
+Repeater['up_9400_9500'].Begin0('up',3,2,2,'202BallastTrack');
+Repeater['down_9400_9500'].Begin0('down',3,2,2,'202BallastTrack');
+9499.99;
+Repeater['up_9400_9500'].End();
+Repeater['down_9400_9500'].End();
+# —— 9500-9690m : 202GreenTrack ——
+9500;
+Repeater['up_9500_9690'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_9500_9690'].Begin0('down',3,2,2,'202GreenTrack');
+9689.99;
+Repeater['up_9500_9690'].End();
+Repeater['down_9500_9690'].End();
+# —— 9690-9920m : 202StreetTrack ——
+9690;
+Repeater['up_9690_9920'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_9690_9920'].Begin0('down',3,2,2,'202StreetTrack');
+9919.99;
+Repeater['up_9690_9920'].End();
+Repeater['down_9690_9920'].End();
+# —— 9920-10092m : 202GreenTrack ——
+9920;
+Repeater['up_9920_10092'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_9920_10092'].Begin0('down',3,2,2,'202GreenTrack');
+10091.92;
+Repeater['road'].End();
+10091.99;
+Repeater['up_9920_10092'].End();
+Repeater['down_9920_10092'].End();
+# —— 10092-10240m : 202GreenTrack ——
+10092;
+Repeater['up_10092_10240'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_10092_10240'].Begin0('down',3,2,2,'202GreenTrack');
+10239.99;
+Repeater['up_10092_10240'].End();
+Repeater['down_10092_10240'].End();
+# —— 10240-10440m : 202StreetTrack ——
+10240;
+Repeater['up_10240_10440'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_10240_10440'].Begin0('down',3,2,2,'202StreetTrack');
+10439.99;
+Repeater['up_10240_10440'].End();
+Repeater['down_10240_10440'].End();
+# —— 10440-11240m : 202GreenTrack ——
+10440;
+Repeater['up_10440_11240'].Begin0('up',3,2,2,'202GreenTrack');
+Repeater['down_10440_11240'].Begin0('down',3,2,2,'202GreenTrack');
+11239.99;
+Repeater['up_10440_11240'].End();
+Repeater['down_10440_11240'].End();
+# —— 11240-12450m : 202StreetTrack ——
+11240;
+Repeater['up_11240_12450'].Begin0('up',3,2,2,'202StreetTrack');
+Repeater['down_11240_12450'].Begin0('down',3,2,2,'202StreetTrack');
+12449.99;
+Repeater['up_11240_12450'].End();
+Repeater['down_11240_12450'].End();
+12449.99;
 #停车位置
 127; Station['小平岛前'].Put(1,-2,2);
 560; Station['河口'].Put(1,-2,2);
@@ -41,6 +215,4 @@ Repeater['downAfterBridge'].Begin0('down',3,1,1,'202Slab1');
 1705; Station['中国华录'].Put(1,-2,2);
 2652; Station['七贤岭地铁站'].Put(1,-2,-2);
 3101; Station['万达广场'].Put(1,-2,2);
-10091.92;
-Repeater['road'].End();
 12398; Station['兴工街'].Put(1,-2,2);
